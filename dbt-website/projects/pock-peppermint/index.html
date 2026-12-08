@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pock Peppermint – Peppermint Inhaler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Prompt:wght@400;500;600&display=swap">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<header class="top">
+  <a class="logo" href="#home"><img src="assets/logo.png" alt="" width="40" height="40"><span>Pock Peppermint</span></a>
+  <div class="top-right">
+    <nav aria-label="Main menu" data-i18n-aria="nav"><a href="#home" data-i18n="n1">Home</a><a href="#products" data-i18n="n2">Products</a><a href="#brand" data-i18n="n3">Brand</a><a href="#contact" data-i18n="n4">Contact</a></nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language / เปลี่ยนภาษา"><span data-l="th">TH</span><span data-l="en">ENG</span></button>
+  </div>
+  <a href="../../works.html" style="position:absolute;top:calc(100% - 4px);right:12px;font-size:13px;line-height:1;padding:7px 12px;border-radius:20px;background:#fff;border:1px solid #cfeee3;color:#0a8a73;text-decoration:none;white-space:nowrap">&larr; DBT</a>
+</header>
+<main>
+<section class="hero" id="home">
+<canvas id="c" aria-label="3D model of the Peppermint Inhaler. Drag to rotate." data-i18n-aria="canvas"></canvas>
+<img id="fb" class="fb" alt="POCK Peppermint Inhaler" hidden>
+<p id="gl-note" class="note">Loading 3D model…</p>
+<div class="heroText"><h1 data-i18n-html="h1">Peppermint<br>Inhaler</h1><p data-i18n="sub">Cool peppermint freshness you can carry anywhere.</p></div>
+<div class="heroSide" aria-hidden="true" data-i18n-html="side">Fresh<br>Cool<br>Clean</div>
+<p class="hint" data-i18n="hint">Drag to rotate 360° in any direction. Scroll to spin it. Hold Ctrl and scroll to zoom.</p>
+<div class="bar">
+  <button id="auto" aria-pressed="true" data-i18n="b1">Auto rotate</button>
+  <button id="front" data-i18n="b2">Front</button>
+  <button id="top" data-i18n="b3">Top view</button>
+</div>
+</section>
+<div class="marq" aria-hidden="true"><div id="mq"><span>Pock Peppermint</span><span class="o" data-i18n="mq1">Fresh</span><span>Pock Peppermint</span><span class="o" data-i18n="mq2">Cool</span><span>Pock Peppermint</span><span class="o" data-i18n="mq3">Clean</span><span>Pock Peppermint</span></div></div>
+<section class="s" id="products">
+  <h2 class="rv" data-i18n="ph2">Cool, clean, ready to carry.</h2>
+  <div class="stage">
+    <div class="feats feats-l">
+      <div class="feat rv"><h3 data-i18n="f1t">Fresh scent</h3><p data-i18n="f1d">Cool peppermint that feels refreshing with every breath.</p></div>
+      <div class="feat rv" style="--d:.12s"><h3 data-i18n="f2t">Clean design</h3><p data-i18n="f2d">A glossy white body with mint-green branding.</p></div>
+    </div>
+    <figure class="showcase">
+      <img class="splash" src="assets/splash.svg" alt="" aria-hidden="true">
+      <img class="bottle" src="assets/inhaler.png" alt="Pock Peppermint Inhaler" width="583" height="1100" loading="lazy">
+    </figure>
+    <div class="feats feats-r">
+      <div class="feat rv" style="--d:.24s"><h3 data-i18n="f3t">Easy to carry</h3><p data-i18n="f3d">A compact stick shape made for everyday use.</p></div>
+      <div class="feat rv" style="--d:.36s"><h3 data-i18n="f4t">Breathe easy</h3><p data-i18n="f4d">A cooling aroma for a light, comfortable feel.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="brand"><div class="s">
+  <h2 class="rv" data-i18n="bh">About Pock Peppermint</h2>
+  <!-- ✏️ EDIT YOUR ABOUT TEXT HERE: English words are inside the <p> tags below, Thai words are in js/lang.js -->
+  <div class="about-text">
+    <p class="lead rv" style="--d:.1s" data-i18n="a1">I created this product because I noticed that more and more people are using inhalers frequently. I also noticed that many of them carry large inhaler bottles, which can be difficult to carry around.</p>
+    <p class="lead rv" style="--d:.2s" data-i18n="a2">This inspired me to create a smaller and more portable inhaler with a fragrance that better suits Thai people. It provides a refreshing and pleasant scent that helps you feel fresh, clear your mind, and stay focused.</p>
+    <p class="lead rv" style="--d:.3s" data-i18n="a3">I also chose a bright white color to make the product stand out and easy to find and pick up.</p>
+  </div>
+  <div class="kit">
+    <figure class="kit-card kit-logo rv"><img src="assets/pock-logo.png" alt="Pock logo" data-i18n-alt="altLogo"></figure>
+    <figure class="kit-card kit-pack rv" style="--d:.1s"><img src="assets/package.png" alt="Pock Peppermint Inhaler packaging design" data-i18n-alt="altPack"></figure>
+  </div>
+  <ul class="kcolors">
+    <li class="kc rv" style="--d:0s"><span class="kc-sw" style="--c:#203522"></span><span class="kc-pill kc-name"><b data-i18n="c1">Charcoal Green</b><em>#203522</em></span><span class="kc-pill kc-mean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14 0 9-4 14-12 14"/><path d="M5 19c3-4 6-7 10-9"/></svg><span data-i18n="m1">Trust &amp; naturalness</span></span></li>
+    <li class="kc rv" style="--d:.08s"><span class="kc-sw" style="--c:#0B7B60"></span><span class="kc-pill kc-name"><b data-i18n="c2">Emerald Green</b><em>#0B7B60</em></span><span class="kc-pill kc-mean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14 0 9-4 14-12 14"/><path d="M5 19c3-4 6-7 10-9"/></svg><span data-i18n="m2">Freshness &amp; wellbeing</span></span></li>
+    <li class="kc rv" style="--d:.16s"><span class="kc-sw" style="--c:#72D9AE"></span><span class="kc-pill kc-name"><b data-i18n="c3">Mint Green</b><em>#72D9AE</em></span><span class="kc-pill kc-mean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14 0 9-4 14-12 14"/><path d="M5 19c3-4 6-7 10-9"/></svg><span data-i18n="m3">Cool &amp; relaxing</span></span></li>
+    <li class="kc rv" style="--d:.24s"><span class="kc-sw" style="--c:#DCFEF5"></span><span class="kc-pill kc-name"><b data-i18n="c4">Sage Green</b><em>#DCFEF5</em></span><span class="kc-pill kc-mean"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 15-14 0 9-4 14-12 14"/><path d="M5 19c3-4 6-7 10-9"/></svg><span data-i18n="m4">Clean &amp; gentle</span></span></li>
+  </ul>
+</div></section>
+<section class="s" id="contact">
+  <h2 class="rv" data-i18n="ch">Say hello.</h2>
+  <p class="lead rv" style="--d:.1s" data-i18n="cl">Questions, wholesale or press? We’d love to hear from you.</p>
+</section>
+</main>
+<footer>
+  <nav class="social" aria-label="Social links" data-i18n-aria="social">
+    <a href="https://www.instagram.com/yourbrand" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://www.facebook.com/yourbrand" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.4c-.3 0-1.3-.2-2.4-.2-2.4 0-4.1 1.5-4.1 4.2v2.4H7.5V13h2.8v8h3.2z"/></svg></a>
+    <a href="https://line.me/ti/p/~yourbrand" target="_blank" rel="noopener" aria-label="LINE"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3C6.9 3 3 6.3 3 10.4c0 3.6 3 6.2 6.8 6.9l-.6 3.2 4.4-3.3c3.9-.5 7.4-3 7.4-6.8C21 6.3 17.1 3 12 3z"/><text x="12" y="12.6" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="5.2" font-weight="700" fill="currentColor" stroke="none">LINE</text></svg></a>
+    <a href="mailto:your@email.com" aria-label="Gmail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg></a>
+  </nav>
+  <a class="tel" href="tel:0XXXXXXXXX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>0X-XXX-XXXX</a>
+  <p>© 2026 Pock Peppermint</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

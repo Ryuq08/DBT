@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>แนะนำสาขา | DBT</title>
+  <meta name="description" content="สาขาเทคโนโลยีธุรกิจดิจิทัลคืออะไร พร้อมของลองเล่น 5 ด้าน">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <script src="js/motion.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="DBT B.T.Ad. กลับหน้าแรก"><img src="images/btad-logo.png" width="50" height="51" alt="ตราวิทยาลัย B.T.Ad.">DBT<span>B.T.Ad.</span></a>
+    <button class="btn menu-btn" type="button" aria-expanded="false" aria-controls="menu">เมนู</button>
+    <nav class="menu" id="menu" aria-label="เมนูหลัก">
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html" aria-current="page">แนะนำสาขา</a>
+      <a href="works.html">ผลงานและกิจกรรม</a>
+      <a href="career.html">อาชีพและเรียนต่อ</a>
+      <a href="apply.html">สมัครและติดต่อ</a>
+      <a href="quiz.html">ควิซ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <h1>DBT คืออะไร</h1>
+    <p class="lead">DBT คือสาขาเทคโนโลยีธุรกิจดิจิทัล เรียนการใช้เทคโนโลยีสร้างงานและช่วยธุรกิจให้เข้าถึงลูกค้า ด้านล่างนี้คือ 5 ด้านที่ได้เรียน ลองเล่นได้ทุกอัน</p>
+    <nav class="jump" aria-label="เลือกด้านที่อยากลอง"><a href="#web">เว็บไซต์</a><a href="#game">เกม</a><a href="#model">โมเดล 3D</a><a href="#marketing">การตลาดดิจิทัล</a><a href="#graphic">กราฟิก</a></nav>
+    <noscript><p>ของลองเล่นต้องเปิด JavaScript ในเบราว์เซอร์ก่อน</p></noscript>
+  </div>
+</section>
+
+<section class="section" id="web">
+  <div class="wrap play">
+    <div>
+      <h2>เว็บไซต์</h2>
+      <p>ทุกหน้าเว็บเกิดจากโค้ดที่บอกว่าจะแสดงอะไรและหน้าตาแบบไหน ลองเปลี่ยนแล้วดูโค้ดเปลี่ยนตาม</p>
+      <div class="controls">
+        <label><span class="label">ชื่อเว็บ</span><input type="text" maxlength="30" value="ร้านของฉัน"></label>
+        <fieldset><legend>สีพื้น</legend><div class="chips" data-pick="bg"><button class="chip color" type="button" value="#0090ff" style="--c:#0090ff" aria-label="ฟ้า" aria-pressed="true"></button><button class="chip color" type="button" value="#ffd02e" style="--c:#ffd02e" aria-label="เหลือง" aria-pressed="false"></button><button class="chip color" type="button" value="#ff9d94" style="--c:#ff9d94" aria-label="ชมพูส้ม" aria-pressed="false"></button><button class="chip color" type="button" value="#0b1420" style="--c:#0b1420" aria-label="ดำ" aria-pressed="false"></button></div></fieldset>
+        <fieldset><legend>จัดตำแหน่ง</legend><div class="chips" data-pick="align"><button class="chip" type="button" value="left" aria-pressed="true">ชิดซ้าย</button><button class="chip" type="button" value="center" aria-pressed="false">ตรงกลาง</button></div></fieldset>
+      </div>
+    </div>
+    <div class="panel"><div class="mini-bar">เว็บจิ๋วของคุณ</div><div class="mini"><b>ร้านของฉัน</b><span>เข้าชมร้าน</span></div><pre class="code"></pre></div>
+  </div>
+</section>
+
+<section class="section grey" id="game">
+  <div class="wrap play">
+    <div>
+      <h2>เกม</h2>
+      <p>เกมที่สนุกมาจากกติกาที่พอดี ทั้งความเร็ว คะแนน และอุปสรรค</p>
+      <p><strong>วิธีเล่น:</strong> เลื่อนนิ้วหรือเมาส์ในจอเกม หรือใช้ปุ่มลูกศรซ้ายขวา เก็บเหรียญได้ 1 คะแนน โดนบั๊กสีแดงเสีย 2 คะแนน</p>
+    </div>
+    <div class="panel game">
+      <div class="game-bar"><span>คะแนน <b data-score>0</b></span><span>เหลือ <b data-time>20</b> วินาที</span></div>
+      <canvas tabindex="0" role="img" aria-label="เกมเก็บเหรียญ"></canvas>
+      <div class="game-over"><p role="status">เก็บเหรียญให้ได้มากที่สุดใน 20 วินาที</p><button class="btn main" type="button">เริ่มเกม</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="model">
+  <div class="wrap play">
+    <div>
+      <h2>โมเดล 3D</h2>
+      <p>โมเดล 3D เกิดจากรูปทรงเล็กๆ จำนวนมากประกอบกัน เลือกโมเดลแล้วลากเพื่อดูรอบตัวได้เลย</p>
+      <div class="controls">
+        <fieldset><legend>เลือกโมเดล</legend><div class="chips" data-pick="model"><button class="chip" type="button" value="man" aria-pressed="true">มนุษย์</button><button class="chip" type="button" value="pad" aria-pressed="false">จอยเกม</button><button class="chip" type="button" value="dbt" aria-pressed="false">ตัวอักษร DBT</button></div></fieldset>
+      </div>
+    </div>
+    <div class="panel model stage"><canvas data-model="man" tabindex="0" role="img" aria-label="โมเดล 3D ลากหรือกดปุ่มลูกศรเพื่อหมุน"></canvas></div>
+  </div>
+</section>
+
+<section class="section grey" id="marketing">
+  <div class="wrap play">
+    <div>
+      <h2>การตลาดดิจิทัล</h2>
+      <p>โฆษณาที่ดีเริ่มจากรู้ว่ากำลังคุยกับใคร ช่วยร้านชาสมมติร้านนี้เลือกภาพและคำให้ตรงกลุ่มที</p>
+      <div class="controls">
+        <fieldset><legend>ลูกค้าคือใคร</legend><div class="chips" data-pick="who"><button class="chip" type="button" value="student" aria-pressed="true">นักเรียน</button><button class="chip" type="button" value="worker" aria-pressed="false">คนทำงาน</button><button class="chip" type="button" value="health" aria-pressed="false">คนดูแลสุขภาพ</button></div></fieldset>
+        <fieldset><legend>ใช้ภาพไหน</legend><div class="chips" data-pick="picture"><button class="chip" type="button" value="friends" aria-pressed="false">ชาสี่แก้ว</button><button class="chip" type="button" value="desk" aria-pressed="true">ชาบนโต๊ะทำงาน</button><button class="chip" type="button" value="fresh" aria-pressed="false">ชากับใบไม้</button></div></fieldset>
+        <fieldset><legend>ใช้คำไหน</legend><div class="chips" data-pick="copy"><button class="chip" type="button" value="share" aria-pressed="false">มากัน 4 คน จ่ายแค่ 3 แก้ว</button><button class="chip" type="button" value="office" aria-pressed="false">สั่งก่อนเที่ยง ส่งถึงโต๊ะทำงาน</button><button class="chip" type="button" value="sugar" aria-pressed="true">เลือกความหวานได้ตั้งแต่ 0%</button></div></fieldset>
+      </div>
+    </div>
+    <div class="panel"><div class="ad"><div class="ad-card"><svg viewBox="0 0 350 220" role="img" aria-label="ภาพโฆษณาร้านชาสมมติ"></svg><p></p></div></div><p class="feedback" role="status"><b></b><span></span></p></div>
+  </div>
+</section>
+
+<section class="section" id="graphic">
+  <div class="wrap play">
+    <div>
+      <h2>กราฟิก</h2>
+      <p>งานกราฟิกเริ่มจากคิดว่าอยากให้ภาพมีใคร อยู่ที่ไหน และเป็นสไตล์ไหน ลองเลือกแล้วให้ AI วาดให้ดู</p>
+      <div class="controls">
+        <fieldset><legend>ตัวละคร</legend><div class="chips" data-pick="who"><button class="chip" type="button" value="robot" aria-pressed="true">หุ่นยนต์</button><button class="chip" type="button" value="cat" aria-pressed="false">แมว</button><button class="chip" type="button" value="astronaut" aria-pressed="false">นักบินอวกาศ</button></div></fieldset>
+        <fieldset><legend>ฉาก</legend><div class="chips" data-pick="place"><button class="chip" type="button" value="lab" aria-pressed="true">ห้องคอม</button><button class="chip" type="button" value="city" aria-pressed="false">เมืองกลางคืน</button><button class="chip" type="button" value="space" aria-pressed="false">อวกาศ</button></div></fieldset>
+        <fieldset><legend>สไตล์</legend><div class="chips" data-pick="style"><button class="chip" type="button" value="cartoon" aria-pressed="true">การ์ตูน</button><button class="chip" type="button" value="pixel" aria-pressed="false">พิกเซล</button><button class="chip" type="button" value="3d" aria-pressed="false">3D</button></div></fieldset>
+        <div><button class="btn main" type="button" data-make>สร้างรูป</button></div>
+      </div>
+    </div>
+    <div class="panel ai">
+      <div class="ai-frame">
+        <p class="ai-status" role="status">เลือกตัวเลือก แล้วกด "สร้างรูป"</p>
+        <img hidden width="768" height="768" alt="">
+      </div>
+      <p class="note">รูปสร้างด้วย AI จากบริการ <a href="https://pollinations.ai/">Pollinations.ai</a> ต้องใช้อินเทอร์เน็ต สร้างได้ 1 รูปทุก 45 วินาทีต่อเครือข่าย และรูปอาจไม่ตรงที่เลือกทุกครั้ง</p>
+    </div>
+  </div>
+</section>
+
+<section class="section cta"><div class="wrap"><h2>ชอบอันไหนที่สุด?</h2><div class="actions"><a class="btn main" href="quiz.html">ทำควิซหาสาย</a><a class="btn" href="apply.html">ดูวิธีสมัคร</a></div></div></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-id">
+      <img src="images/btad-logo.png" width="72" height="73" alt="ตราวิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ">
+      <div>
+      <p><strong>จัดทำโดยนักศึกษาสาขาเทคโนโลยีธุรกิจดิจิทัล (DBT) B.T.Ad.</strong></p>
+      <p>ผลงานนักศึกษา ไม่ใช่เว็บไซต์ทางการของวิทยาลัย</p>
+      </div>
+    </div>
+    <address class="foot-contact">
+      <p><strong>ติดต่อวิทยาลัย</strong></p>
+      <p>วิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ<br>88 ซอยสุขุมวิท 73 แขวงพระโขนงเหนือ<br>เขตวัฒนา กรุงเทพฯ 10260</p>
+      <p>โทร. <a href="tel:+6623112339">0-2311-2339</a> <a href="tel:+6623116810">0-2311-6810</a><br>รับสมัคร <a href="tel:+6623320252">0-2332-0252</a></p>
+      <p>อีเมล <a href="mailto:btad.voc@btad.ac.th">btad.voc@btad.ac.th</a></p>
+      <p><a href="https://www.facebook.com/computerbtad/">Facebook สาขา DBT</a> <a href="https://www.google.com/maps/search/?api=1&amp;query=วิทยาลัยอาชีวศึกษาเทคนิคบริหารธุรกิจกรุงเทพ">แผนที่</a></p>
+    </address>
+    <div class="foot-links"><a href="index.html">หน้าแรก</a><a href="sources.html">แหล่งที่มา</a><a href="http://www.btad.ac.th/">เว็บไซต์วิทยาลัย</a></div>
+  </div>
+</footer>
+<script src="js/site.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/play.js"></script>
+<script src="js/game.js"></script>
+<script src="js/man-model.js"></script>
+<script src="js/model3d.js"></script>
+</body>
+</html>
